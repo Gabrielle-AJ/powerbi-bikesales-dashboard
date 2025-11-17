@@ -15,11 +15,11 @@ It includes insights into revenue trends, customer segments, seasonal patterns.
 - Data modelling
 - Data Cleaning and transformation (Power Query)
 - DAX calculations
-- Visual analytics and sotry telling
+- Visual analytics and story telling
 - Dashboard design and UI/UX
 
 ### Key insights
-- Weekends show a noticeable spike un casual rider usage
+- Weekends show a noticeable spike in casual rider usage
 - Subscribers dominate weekday morining andn evening rides
 - Peak alignment with commutetimes for subscribers and afternoon leisure for casual users
 
